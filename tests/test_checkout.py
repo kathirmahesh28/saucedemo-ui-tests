@@ -17,4 +17,4 @@ def test_missing_postcode_shows_error(products):
     checkout = products.open_cart().checkout()
     checkout.enter_details("Test", "User", "")
 
-    assert checkout.error_message() == "Error: Postal Code is required"
+    assert checkout.error_message() == "Error: Postcode is required"
